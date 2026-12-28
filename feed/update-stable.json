@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "stable",
-    "version":  "2.5.0",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.0/RobloxVPN-Setup-2.5.0.exe",
-    "sha256":  "0fb668f8abf21c46923b7330f7997663162b66cc8a0993cbc7474dfd8dbafe47",
-    "size":  8725095,
-    "publishedUtc":  "2026-12-28T14:41:49Z",
+    "version":  "2.5.1",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.1/RobloxVPN-Setup-2.5.1.exe",
+    "sha256":  "c48aa3721f56bad30835070569c6280f74336eceb13408f5f1ce7d4daa518881",
+    "size":  8723511,
+    "publishedUtc":  "2026-12-28T14:54:40Z",
     "minVersion":  "2.1.0",
-    "notes":  "First stable release. Install once; updates arrive automatically through this repository."
+    "notes":  "Roblox VPN 2.5.1 - VPN guide: removed the \u0027what will the app do automatically\u0027 paragraph. VPN normalization and behavior are unchanged."
 }
