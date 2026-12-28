@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "dev",
-    "version":  "2.5.6-dev",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.6-dev/RobloxVPN-Setup-2.5.6-dev.exe",
-    "sha256":  "3fb4bace74d6446fbc0c587a942e5d43fdf0fee95bc7af7716d1108acf38967e",
-    "size":  8727801,
-    "publishedUtc":  "2026-12-28T22:15:08Z",
+    "version":  "2.5.7-dev",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.7-dev/RobloxVPN-Setup-2.5.7-dev.exe",
+    "sha256":  "d629a3db53970152711a72d6dd79b2c6197cf34a06f191eedd09478a695a02c4",
+    "size":  8730408,
+    "publishedUtc":  "2026-12-28T22:41:53Z",
     "minVersion":  "2.1.0",
-    "notes":  "Fix: the setup no longer restarts the guard (and kills the Roblox installer) as soon as RobloxPlayerBeta.exe appears; it waits for the installer to finish and then confirms the client, repairing the incomplete Roblox install seen in user logs. Setup now offers Reinstall Roblox when Roblox is already installed (CLI: install-roblox --force). Start Roblox now logs the process exit code and remaining processes when no window appears."
+    "notes":  "Fix: DNS inside the protected session no longer breaks when the VPN provider DNS server does not answer. Every WireGuard config (new imports and existing saved configs migrated automatically by the guard) now gets public fallback DNS servers after the provider DNS, so the OS resolver falls back through the same tunnel. The guard also checks DNS after applying the isolation and logs a clear warning. Also fixes the launch exit-code diagnostic and adds a Reinstall Roblox hint to the no-window error."
 }
