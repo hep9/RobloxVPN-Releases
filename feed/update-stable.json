@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "stable",
-    "version":  "2.5.2",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.2/RobloxVPN-Setup-2.5.2.exe",
-    "sha256":  "617910ead12f43856bf2d945053f5ce4f53447b721064101e5381f4b359a4539",
-    "size":  8727222,
-    "publishedUtc":  "2026-12-28T15:25:21Z",
+    "version":  "2.5.3",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.3/RobloxVPN-Setup-2.5.3.exe",
+    "sha256":  "ef0d4965b93d5c81c0b02a8e673b5842c2c2d70aca1b3143ccb8570e5ae40bb9",
+    "size":  8727384,
+    "publishedUtc":  "2026-12-28T20:22:12Z",
     "minVersion":  "2.1.0",
-    "notes":  "New Setup window design; same features and behavior."
+    "notes":  "Fix: automatic setup on a new machine could fail creating the RobloxEnv Windows profile (HRESULT 0x8007007B). CreateProfile now receives the user name instead of the profile path, and setup failures are logged."
 }
