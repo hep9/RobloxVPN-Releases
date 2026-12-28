@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "stable",
-    "version":  "2.5.3",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.3/RobloxVPN-Setup-2.5.3.exe",
-    "sha256":  "ef0d4965b93d5c81c0b02a8e673b5842c2c2d70aca1b3143ccb8570e5ae40bb9",
-    "size":  8727384,
-    "publishedUtc":  "2026-12-28T20:22:12Z",
+    "version":  "2.5.4",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.4/RobloxVPN-Setup-2.5.4.exe",
+    "sha256":  "f0f2d0b6d2711debd997d5d19a327ba05017c093f7a23ef252732342def26b3a",
+    "size":  8729082,
+    "publishedUtc":  "2026-12-28T21:58:42Z",
     "minVersion":  "2.1.0",
-    "notes":  "Fix: automatic setup on a new machine could fail creating the RobloxEnv Windows profile (HRESULT 0x8007007B). CreateProfile now receives the user name instead of the profile path, and setup failures are logged."
+    "notes":  "Fix: Roblox could start but never show a window when Roblox ran a background/tray client (SingleInstanceGuard 1400/1460). The app now closes idle Roblox tray clients before launching, waits for the real window (retries once), and removes Roblox auto-start from the RobloxEnv account so it cannot run outside a protected session."
 }
