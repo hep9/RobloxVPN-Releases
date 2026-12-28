@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "stable",
-    "version":  "2.5.4",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.4/RobloxVPN-Setup-2.5.4.exe",
-    "sha256":  "f0f2d0b6d2711debd997d5d19a327ba05017c093f7a23ef252732342def26b3a",
-    "size":  8729082,
-    "publishedUtc":  "2026-12-28T21:58:42Z",
+    "version":  "2.5.5",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.5/RobloxVPN-Setup-2.5.5.exe",
+    "sha256":  "1fc6f41fea895e5878a653f2d61ea65d7c833d78463a5f6b16fc3c4f6fbcd3b0",
+    "size":  8728801,
+    "publishedUtc":  "2026-12-28T22:14:00Z",
     "minVersion":  "2.1.0",
-    "notes":  "Fix: Roblox could start but never show a window when Roblox ran a background/tray client (SingleInstanceGuard 1400/1460). The app now closes idle Roblox tray clients before launching, waits for the real window (retries once), and removes Roblox auto-start from the RobloxEnv account so it cannot run outside a protected session."
+    "notes":  "Fix: the setup no longer restarts the guard (and kills the Roblox installer) as soon as RobloxPlayerBeta.exe appears; it waits for the installer to finish and then confirms the client, repairing the incomplete Roblox install seen in user logs. Setup now offers Reinstall Roblox when Roblox is already installed (CLI: install-roblox --force). Start Roblox now logs the process exit code and remaining processes when no window appears."
 }
