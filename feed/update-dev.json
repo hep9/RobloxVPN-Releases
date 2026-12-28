@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "dev",
-    "version":  "2.5.2-dev",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.2-dev/RobloxVPN-Setup-2.5.2-dev.exe",
-    "sha256":  "a7b8a0136d4d26d6d8437d7dc0b314bc67c48c99968c5cab6eb606e7486518c9",
-    "size":  8725467,
-    "publishedUtc":  "2026-12-28T14:55:20Z",
+    "version":  "2.5.3-dev",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.3-dev/RobloxVPN-Setup-2.5.3-dev.exe",
+    "sha256":  "aa6d8d3c08653384553c51ff22022cbb436b09d3defba94e01020e4ac8af2168",
+    "size":  8727240,
+    "publishedUtc":  "2026-12-28T15:26:00Z",
     "minVersion":  "2.1.0",
-    "notes":  "Roblox VPN 2.5.2-dev"
+    "notes":  "New Setup window design; same features and behavior. (dev)"
 }
