@@ -1,0 +1,12 @@
+{
+    "schema":  1,
+    "product":  "RobloxVPN",
+    "channel":  "dev",
+    "version":  "2.5.0-dev",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.0-dev/RobloxVPN-Setup-2.5.0-dev.exe",
+    "sha256":  "d79d52f221fad532636155b29cac8188ba6d945397cd8caff50503074100a563",
+    "size":  8725544,
+    "publishedUtc":  "2026-12-28T14:29:54Z",
+    "minVersion":  "2.1.0",
+    "notes":  "Roblox VPN 2.5.0-dev"
+}
