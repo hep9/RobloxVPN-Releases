@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "dev",
-    "version":  "2.5.7-dev",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.7-dev/RobloxVPN-Setup-2.5.7-dev.exe",
-    "sha256":  "d629a3db53970152711a72d6dd79b2c6197cf34a06f191eedd09478a695a02c4",
-    "size":  8730408,
-    "publishedUtc":  "2026-12-28T22:41:53Z",
+    "version":  "2.5.8-dev",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.8-dev/RobloxVPN-Setup-2.5.8-dev.exe",
+    "sha256":  "5ef001e3f4cd5f2a6d17f677c3738dc06cfbba62f36b63b1945c82201121aa03",
+    "size":  8731732,
+    "publishedUtc":  "2026-12-29T10:19:24Z",
     "minVersion":  "2.1.0",
-    "notes":  "Fix: DNS inside the protected session no longer breaks when the VPN provider DNS server does not answer. Every WireGuard config (new imports and existing saved configs migrated automatically by the guard) now gets public fallback DNS servers after the provider DNS, so the OS resolver falls back through the same tunnel. The guard also checks DNS after applying the isolation and logs a clear warning. Also fixes the launch exit-code diagnostic and adds a Reinstall Roblox hint to the no-window error."
+    "notes":  "Donation button now opens Ko-fi (https://ko-fi.com/muhannadrobloxvpn)."
 }
