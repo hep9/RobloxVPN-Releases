@@ -2,11 +2,11 @@
     "schema":  1,
     "product":  "RobloxVPN",
     "channel":  "dev",
-    "version":  "2.5.8-dev",
-    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.8-dev/RobloxVPN-Setup-2.5.8-dev.exe",
-    "sha256":  "5ef001e3f4cd5f2a6d17f677c3738dc06cfbba62f36b63b1945c82201121aa03",
-    "size":  8731732,
-    "publishedUtc":  "2026-12-29T10:19:24Z",
+    "version":  "2.5.9-dev",
+    "url":  "https://github.com/hep9/RobloxVPN-Releases/releases/download/v2.5.9-dev/RobloxVPN-Setup-2.5.9-dev.exe",
+    "sha256":  "71f01884b9c3e17cafa2328c53eb12111e68ef058971df9844708af4fd5aa031",
+    "size":  8731716,
+    "publishedUtc":  "2026-12-29T10:33:32Z",
     "minVersion":  "2.1.0",
-    "notes":  "Donation button now opens Ko-fi (https://ko-fi.com/muhannadrobloxvpn)."
+    "notes":  "Single-instance launcher: opening the app again brings the existing window to the front instead of opening another window."
 }
