@@ -1,12 +1,16 @@
 {
-    "schema":  1,
-    "product":  "RobloxVPN",
-    "channel":  "dev",
-    "version":  "2.5.10-dev",
-    "url":  "https://github.com/hep9/RobloxVPN/releases/download/v2.5.10-dev/RobloxVPN-Setup-2.5.10-dev.exe",
-    "sha256":  "1435f495f4bb17314091d746a6c28828c3a2ed297b1c67be972add141ce3bedd",
-    "size":  8736002,
-    "publishedUtc":  "2026-12-29T12:02:11Z",
-    "minVersion":  "2.1.0",
-    "notes":  "إصلاح تشغيل Roblox: واجهة الحماية تتحدث فوراً قبل الإطلاق، ونافذة بداية Roblox تُحتسب نافذة، وفحص حماية قبل وبعد الإطلاق، وتقوية الإيقاف الآمن عند فقدان VPN."
+  "schema": 1,
+  "product": "RobloxVPN",
+  "channel": "dev",
+  "version": "2.5.10-dev",
+  "url": "https://github.com/hep9/RobloxVPN/releases/download/v2.5.10-dev/RobloxVPN-Setup-2.5.10-dev.exe",
+  "sha256": "1435f495f4bb17314091d746a6c28828c3a2ed297b1c67be972add141ce3bedd",
+  "size": 8736002,
+  "notes": "إصلاح تشغيل Roblox: واجهة الحماية تتحدث فوراً قبل الإطلاق، ونافذة بداية Roblox تُحتسب نافذة، وفحص حماية قبل وبعد الإطلاق، وتقوية الإيقاف الآمن عند فقدان VPN.",
+  "publishedUtc": "2026-12-29T12:02:11Z",
+  "minVersion": "2.1.0",
+  "keyId": "rvpn-26b7af5c",
+  "signedAtUtc": "2026-12-29T13:52:32Z",
+  "expiresUtc": "2027-06-27T13:52:32Z",
+  "signature": "lycVR5fQhHDx3ZRMvOBH9tKhhBANgSEFSBX5kOYM1OnERKpYcTJ/KnlG5mfThniVXGcfz8vmYOwCWTi0HJPvAQ=="
 }
